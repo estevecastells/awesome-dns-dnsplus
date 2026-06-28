@@ -44,6 +44,7 @@
 - dig
 - nslookup
 - [DNSPerf & ResPerf](https://nominum.com/measurement-tools/) - DNSPerf and ResPerf are free tools developed by Nominum that make it simple to gather accurate latency and throughput metrics for Domain Name Service (DNS).
+- [DomScan](https://domscan.net) - Domain intelligence with DNS, WHOIS/RDAP, SSL/TLS and DNS propagation lookup tools, plus an API and MCP server.
 
 ## Libraries
 
